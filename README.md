@@ -24,13 +24,15 @@
 
 ## 🚀 About Me
 
-I'm an AI engineer focused on understanding how intelligent systems work end-to-end, from data and model behavior to application, testing, and runtime. I enjoy going beyond a successful model response to understand the engineering decisions that make an AI application useful, testable, and maintainable.
+I'm an AI Engineer focused on building end-to-end intelligent systems, combining Machine Learning, Deep Learning, and LLM Engineering. My work spans the full AI development lifecycle from data preparation and model experimentation to retrieval, inference, application development, evaluation, and deployment.
 
-- 🤖 Building **machine learning and LLM-powered applications**.
-- 🧠 Exploring **tokenization, generation, prompt construction, structured outputs, and model evaluation**.
-- ⚙️ Developing Python backends with **FastAPI**, integrating local models through **Ollama**.
-- 🧪 Prioritizing **testing, reproducibility, failure handling, and reliable application behavior**.
-- 👁️ Applying deep learning to **computer vision and object detection**.
+- 🧠 **Machine Learning & Deep Learning:** Working with data pipelines, model experimentation, transfer learning, performance evaluation, and model explainability.
+- 🤖 **LLM Engineering & Inference:** Exploring Transformer architectures, tokenization, embeddings, autoregressive generation, context management, structured outputs, and local model inference.
+- 🔎 **RAG & Knowledge Systems:** Building document-grounded AI applications with structure-aware ingestion, multilingual embeddings, vector databases, semantic retrieval, source citations, and retrieval evaluation.
+- ⚙️ **AI Application Engineering:** Developing Python-based AI applications and modular backends using FastAPI, integrating local LLMs through Ollama, and engineering APIs, runtime controls, session management, and failure handling.
+- 👁️ **Computer Vision:** Developing image classification and object detection systems, experimenting with CNN architectures and transfer learning, and applying Grad-CAM, CUDA, and FP16 inference optimization.
+- 🧪 **Reliability & Deployment:** Focusing on automated testing, benchmarking, data integrity, reproducible experiments, Docker-based deployment, and validating real inference workflows.
+- 🚀 **Currently Exploring:** LLM inference optimization, AI agents, advanced RAG architectures, and the engineering principles behind reliable, scalable AI systems.
 
 ---
 
