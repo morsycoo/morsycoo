@@ -1,132 +1,87 @@
-<!-- ========================================================= -->
-<!--                         HEADER                            -->
-<!-- Keep the animated typing SVG and wave banner              -->
-<!-- ========================================================= -->
+# Hi 👋, I'm Mahmoud Morsy
 
-<h1 align="center">
-  Hi 👋, I'm Mahmoud Morsy
-</h1>
+### AI Engineer | LLM & RAG Systems | Machine Learning | Computer Vision
 
-<h3 align="center">
-  AI Engineer • Machine Learning Engineer • LLM Applications
-</h3>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Building+End-to-End+AI+Systems;LLM+Engineering+%26+RAG;Machine+Learning+%26+Deep+Learning;Computer+Vision+%26+Object+Detection;Reliable+Inference+%26+GPU+Deployment](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=22\&duration=3000\&pause=1000\&color=3B82F6\&center=true\&vCenter=true\&width=720\&lines=Building+End-to-End+AI+Systems;LLM+Engineering+%26+RAG;Machine+Learning+%26+Deep+Learning;Computer+Vision+%26+Object+Detection;Reliable+Inference+%26+GPU+Deployment)" alt="AI Engineering focus areas" />
+\</p>
 
-<p align="center">
-  Building practical AI systems from model experimentation to reliable applications.
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Machine+Learning;Deep+Learning;Natural+Language+Processing;Computer+Vision;Production+AI;FastAPI+%7C+Docker+%7C+MLOps" alt="Animated typing: Machine Learning, Deep Learning, NLP, Computer Vision, Production AI, FastAPI, Docker, and MLOps" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:38BDF8&height=120&section=footer" alt="Blue animated-style wave banner" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:38BDF8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,100:38BDF8\&height=100\&section=footer)" alt="Blue wave banner" />
+\</p>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I'm an AI engineer focused on understanding how intelligent systems work end-to-end, from data and model behavior to application, testing, and runtime. I enjoy going beyond a successful model response to understand the engineering decisions that make an AI application useful, testable, and maintainable.
+I build and evaluate end-to-end AI systems — from data engineering and model experimentation to LLM applications, computer vision, inference APIs, and GPU-accelerated deployment.
 
-- 🤖 Building **machine learning and LLM-powered applications**.
-- 🧠 Exploring **tokenization, generation, prompt construction, structured outputs, and model evaluation**.
-- ⚙️ Developing Python backends with **FastAPI**, integrating local models through **Ollama**.
-- 🧪 Prioritizing **testing, reproducibility, failure handling, and reliable application behavior**.
-- 👁️ Applying deep learning to **computer vision and object detection**.
+My focus is on engineering beyond the model: **reliable architecture, measurable results, reproducibility, and production-ready inference workflows.**
 
 ---
 
-## 🧩 Featured Projects
+## Featured Projects
 
-### 🪄 [HADOTA - حَدُّوتَة](https://github.com/morsycoo/HADOTA)
+### 🧠 [DALIL — Local Knowledge Assistant](https://github.com/morsycoo/Dalil)
 
-**A local Arabic/English AI assistant powered by a locally running language model.**
+**RAG · Python · FastAPI · Multilingual-E5 · ChromaDB · Ollama · Qwen3.8:27B**
 
-HADOTA connects a browser-based chat interface to a FastAPI backend and a local Qwen model served through Ollama. The project explores the full message lifecycle from request validation and session ownership to prompt construction, inference, response handling, and rendering the result in the UI.
+Built a local-first Arabic/English RAG assistant with grounded answers, source citations, and insufficient-evidence handling. Indexed **228 chunks across 6 documents**, achieving **91.67% Hit Rate\@3** and **97.92% Recall\@10** on a frozen evaluation dataset. Integrated Document QA into HADOTA; **909 project-wide tests passed** in the recorded integrated run.
 
-**Engineering highlights**
-- Local inference through **Ollama + Qwen3.8:27B**.
-- FastAPI web application with anonymous, in-memory sessions and isolated conversations.
-- Prompt and context management, structured-output support, and generation-result handling.
-- Reliability controls including request-size limits, rate limits, concurrency controls, session expiry, and failed-turn recovery.
-- Automated tests, real-Ollama smoke tests, and health/readiness checks.
+### 🤖 [HADOTA — Local AI Assistant](https://github.com/morsycoo/HADOTA)
 
-**Latest recorded local verification:** 366 tests passed · 91% reported test coverage · 3 real-Ollama smoke tests passed. These are results from a recorded run, not a claim of production certification or public deployment.
+**LLM Engineering · Python · FastAPI · Ollama · Qwen3.8:27B**
 
----
+Built a bilingual local LLM application with a modular inference runtime, token-aware context management, structured output validation, and controlled conversation lifecycles. Verified with **366 passing tests, 91% code coverage, and 3 real-Ollama smoke tests** in the recorded closeout run.
 
-## 🧠 Areas I'm Exploring
+### 🐾 [Fine-Grained Pet Breed Classification](https://github.com/morsycoo/Fine-Grained-Pet-Breed-Classification)
 
-| Area | Current focus |
-|---|---|
-| **LLM Engineering** | Tokenization, decoding, prompt construction, context windows, structured generation, and evaluation |
-| **AI Application Engineering** | Connecting models to usable applications and separating UI, API, services, and runtime responsibilities |
-| **Backend & APIs** | Python, FastAPI, request validation, session lifecycle, error handling, and concurrency |
-| **Reliability & Testing** | Pytest, mocked-runtime tests, integration tests, regression cases, and failure recovery |
-| **Machine Learning** | Model experimentation, metrics, validation, and evidence-driven iteration |
-| **Computer Vision** | Object detection, inference pipelines, performance analysis, and image/video processing |
-| **Deployment & MLOps** | Reproducible environments, Docker, runtime configuration, and operational checks |
+**PyTorch · EfficientNet-B0 · ResNet18 · Grad-CAM · FastAPI · Docker · CUDA**
+
+Developed a **37-class** cat and dog breed classifier. Achieved **90.46% test accuracy** and **0.9021 Macro F1** with EfficientNet-B0 using only **4.05M parameters**. Completed model comparison, explainability, and containerized GPU inference.
+
+### 🚧 [Road Damage Detection](https://github.com/morsycoo/Road-Damage-Detection-using-YOLO)
+
+**YOLO26s · PyTorch · OpenCV · FastAPI · Docker · CUDA · FP16**
+
+Built an image and video road-damage detector using **23,767 images and 55,006 annotations** across four damage classes. Achieved **60.68% mAP\@50**; optimized FP16 inference to **43.95 images/sec**, with **0.9950 mean bounding-box IoU** against FP32. Validated image/video APIs and NVIDIA GPU execution inside Docker.
 
 ---
 
-## 📊 GitHub Analytics
+## Technical Stack
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=morsycoo&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
-
-<img height="170" src="https://streak-stats.demolab.com?user=morsycoo&theme=github-dark&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=morsycoo&theme=github-dark&hide_border=true"/>
-
-</p>
+| Area                      | Technologies                                                                                          |
+| ------------------------- | ----------------------------------------------------------------------------------------------------- |
+| **Languages & Data**      | Python, SQL, NumPy, Pandas                                                                            |
+| **Machine Learning**      | PyTorch, Torchvision, Scikit-learn, XGBoost, LightGBM, MLflow, SHAP                                   |
+| **LLM & RAG**             | Ollama, Qwen, Hugging Face Transformers, Tokenizers, Sentence Transformers, Multilingual-E5, ChromaDB |
+| **NLP & Computer Vision** | NLTK, spaCy, OpenCV, Ultralytics YOLO, Grad-CAM                                                       |
+| **Backend & APIs**        | FastAPI, Uvicorn, Pydantic, HTTPX, JSON Schema                                                        |
+| **Deployment & Testing**  | Docker, CUDA, pytest, GitHub Actions                                                                  |
+| **Developer Tools**       | Git, GitHub, Linux, Bash, MySQL, Jupyter, VS Code                                                     |
 
 ---
 
-## 🛠 Tech Stack
+## GitHub Analytics
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,docker,git,github,linux,vscode,mysql,bash,jupyter" alt="Python, PyTorch, FastAPI, Docker, Git, GitHub, Linux, VS Code, MySQL, Bash, and Jupyter" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Ollama-Local%20LLM%20Runtime-111111?style=for-the-badge" alt="Ollama local LLM runtime" />
-  <img src="https://img.shields.io/badge/Transformers-Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Transformers" />
-  <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/SHAP-FF0051?style=for-the-badge" alt="SHAP" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest" alt="Pytest" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker" alt="Docker Compose" />
-  <img src="https://img.shields.io/badge/Uvicorn-499848?style=flat-square" alt="Uvicorn" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/TF--IDF-1976D2?style=flat-square" alt="TF-IDF" />
-  <img src="https://img.shields.io/badge/NLTK-85C1E9?style=flat-square" alt="NLTK" />
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square" alt="spaCy" />
-</p>
+\<p align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=morsycoo&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=morsycoo\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />   \<img height="160" src="[https://streak-stats.demolab.com?user=morsycoo&theme=github-dark&hide_border=true](https://streak-stats.demolab.com?user=morsycoo\&theme=github-dark\&hide_border=true)" alt="GitHub contribution streak" /> \</p>
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
-I'm interested in AI engineering, LLM applications, machine learning systems, open-source collaboration, and sharing what I learn while building.
+\<p align="center">
+&#x20; \<a href="[https://github.com/morsycoo](https://github.com/morsycoo)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-morsycoo-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-morsycoo-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/morsycoo](https://www.linkedin.com/in/morsycoo)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://kaggle.com/mahmoudmorsy](https://kaggle.com/mahmoudmorsy)">
+&#x20;   \<img src="[https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Kaggle" />
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <a href="https://github.com/morsycoo">
-    <img src="https://img.shields.io/badge/GitHub-morsycoo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <a href="https://www.linkedin.com/in/morsycoo">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
-</p>
-
-<p align="center">
-  Thank you for visiting, and happy building! 🚀
-</p>
+\<p align="center">
+&#x20; \<i>Engineering intelligent systems, one measurable improvement at a time.\</i>
+\</p>
