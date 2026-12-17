@@ -36,7 +36,7 @@ I'm an AI engineer focused on understanding how intelligent systems work end-to-
 
 ## 🧩 Featured Projects
 
-### 🧭 [DALIL — Local Knowledge Assistant](https://github.com/morsycoo/Dalil)
+### 🧭 [DALIL - دليل](https://github.com/morsycoo/Dalil)
 
 **A local-first Arabic/English knowledge assistant built with Retrieval-Augmented Generation.**
 
@@ -132,7 +132,7 @@ HADOTA connects a browser-based chat interface to a FastAPI backend and a local 
 
 ## 🤝 Let's Connect
 
-I'm interested in AI engineering, LLM applications, machine learning systems, computer vision, open-source collaboration, and sharing what I learn while building.
+I'm interested in AI engineering, LLM applications, ML systems, CV, open-source collaboration, and sharing what I learn while building.
 
 <p align="center">
   <a href="https://github.com/morsycoo">
